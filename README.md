@@ -4,7 +4,7 @@
 
 ## Публикация
 
-[Сайт на Netlify](https://serene-kitten-0601ea.netlify.app). Тестовая публикация Netlify Drop временная, пока не закреплена в аккаунте.
+[Сайт на Netlify](https://serene-kitten-0601ea.netlify.app). Сайт опубликован и доступен без входа.
 
 ## Запуск
 
