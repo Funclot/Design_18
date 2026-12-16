@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env*
+*.docx
+*.pptx
+.check.mjs
+lighthouse.*
+maket.svg
+/screenshots/*
+!/screenshots/desktop-catalog.png
+!/screenshots/mobile-catalog.png

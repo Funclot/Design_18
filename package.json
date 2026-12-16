@@ -1,0 +1,16 @@
+{
+  "name": "lab18-finance",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "vite": "^6.3.0",
+    "sass": "^1.89.0",
+    "typescript": "^5.8.3"
+  }
+}
