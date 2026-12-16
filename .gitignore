@@ -9,3 +9,4 @@ maket.svg
 /screenshots/*
 !/screenshots/desktop-catalog.png
 !/screenshots/mobile-catalog.png
+.netlify/
